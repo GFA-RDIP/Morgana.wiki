@@ -13,4 +13,6 @@
 * Open GUI interface - populate canvas with basic statistical information.
 * Filter or grey-out visualizations that are not suitable.
 * Allow user to select columns and set virtualization.
+
+![](./basic_Design_001.png)
  
