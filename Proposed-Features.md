@@ -14,5 +14,5 @@
 * Filter or grey-out visualizations that are not suitable.
 * Allow user to select columns and set virtualization.
 
-![](./basic_Design_001.png)
+![](https://github.com/GFA-RDIP/Morgana/blob/master/images/Basic_Design_001.png)
  
